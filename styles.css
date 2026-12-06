@@ -545,10 +545,15 @@ img {
 
 .project-videos figure {
     margin: 0;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .project-videos video {
+    display: block;
     width: 100%;
+    max-width: 100%;
+    height: auto;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-color);
     background-color: #000;

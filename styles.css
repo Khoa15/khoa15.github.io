@@ -532,6 +532,34 @@ img {
     color: var(--text-tertiary);
 }
 
+.project-card-wide {
+    grid-column: 1 / -1;
+}
+
+.project-videos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.project-videos figure {
+    margin: 0;
+}
+
+.project-videos video {
+    width: 100%;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background-color: #000;
+}
+
+.project-videos figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
 .project-desc {
     font-size: 0.95rem;
     color: var(--text-secondary);
